@@ -1,0 +1,393 @@
+\documentclass[a4paper,UTF8,zihao=-4,fontset=none]{ctexart}
+\usepackage[left=23mm,right=23mm,top=25mm,bottom=23mm,headheight=25pt,headsep=9mm,footskip=12mm]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,array,tabularx,graphicx,fancyhdr,enumitem}
+\usepackage[table]{xcolor}
+\usepackage{fontspec}
+\setmainfont{Georgia}
+\setsansfont{Arial}
+\setmonofont{Consolas}\setCJKmonofont{Microsoft YaHei}
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf]
+\setCJKsansfont{Microsoft YaHei}[BoldFont=Microsoft YaHei Bold]
+\newCJKfontfamily\hei{Microsoft YaHei}[BoldFont=Microsoft YaHei Bold]
+\definecolor{ink}{HTML}{14293E}
+\definecolor{teal}{HTML}{026B69}
+\definecolor{slate}{HTML}{435D72}
+\definecolor{wash}{HTML}{EAF3F2}
+\definecolor{grey}{HTML}{D3DEE4}
+\definecolor{light}{HTML}{F1F5F7}
+\usepackage[colorlinks=true,linkcolor=teal,urlcolor=teal,bookmarksnumbered=true,pdfencoding=auto]{hyperref}
+\hypersetup{pdftitle={奇数互异覆盖系统的最小公倍数与小模数限制},pdfsubject={有限高度、分支混合与计算辅助证明}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\textcolor{teal}{\sffamily\bfseries\small 覆盖系统\hspace{6pt}/\hspace{6pt}计算辅助证明}}
+\fancyhead[R]{\textcolor{slate}{\small\hei 奇数模数与最小公倍数}}
+\fancyfoot[L]{\textcolor{slate}{\footnotesize\hei 数学研究札记\quad ·\quad 2026 年 12 月}}
+\fancyfoot[R]{\textcolor{teal}{\sffamily\bfseries\thepage}\textcolor{slate}{\sffamily\small\quad / \quad \pageref*{last}}}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{grey}\leaders\hrule height .7pt\hfill}}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\linespread{1.27}
+\setlength{\emergencystretch}{1em}
+\setlist{nosep,leftmargin=1.8em,itemsep=4pt,topsep=4pt}
+\renewcommand{\arraystretch}{1.38}
+\newcommand{\topic}[2]{\clearpage\phantomsection\pdfbookmark[1]{#2}{p#1}\noindent
+{\color{teal}\sffamily\bfseries\fontsize{16}{19}\selectfont #1}\hspace{10pt}{\color{ink}\sffamily\bfseries\fontsize{18}{22}\selectfont #2}\par\vspace{4pt}}
+\newcommand{\subh}[1]{\par\vspace{4pt}{\color{teal}\sffamily\bfseries\large #1}\par}
+\newcommand{\key}[1]{{\color{teal}\sffamily\bfseries #1}}
+\newcommand{\prog}[1]{\textcolor{teal}{\texttt{#1}}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\D}{\mathcal D}
+\newcommand{\cd}{\mathbb{Z}}
+\newcommand{\m}{m_1}
+\newcommand{\norm}[1]{\left\lVert#1\right\rVert}
+\newcommand{\note}[1]{\par{\color{slate}\small #1}\par}
+\newcommand{\sep}{\par{\color{grey}\rule{\linewidth}{.8pt}}\par}
+\newcommand{\mytable}[1]{\arrayrulecolor{grey}\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}}
+\newcommand{\closetable}{\end{tabular*}\arrayrulecolor{black}}
+\begin{document}
+\color{ink}\setlength{\parskip}{6pt}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}
+\pdfbookmark[1]{主要结果}{front}
+{\sffamily\bfseries\fontsize{23}{30}\selectfont 奇数互异覆盖系统的\\[6pt]最小公倍数与小模数限制}\par
+\vspace{3pt}
+设有限个剩余类 \(a_d+d\cd\) 覆盖 \(\cd\)。假定每个模数 \(d>1\) 都是奇数，且模数两两不同。记模数集为 \(\D\)，其最小公倍数为 \(Q\)，前两个模数为 \(m_1<m_2\)。本文给出以下计算辅助必要条件。
+\par\vspace{3pt}
+\begingroup\setlength{\fboxsep}{11pt}
+\colorbox{wash}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering
+{\color{teal}\large\(\displaystyle Q>10^{18},\qquad m_2\le33.\)}\\[7pt]
+\(\displaystyle m_1\ge9\quad\Longrightarrow\quad
+\{9,11,13,15,21,27\}\subseteq\D,\quad m_1=9,\quad Q>10^{845}.\)}}\endgroup
+
+当 \(m_1=9\) 时还要求 \(a_{27}\not\equiv a_9\pmod 9\)，且 \(Q\) 有至少 \(301\) 个不同素因子。前四个模数必须为 \(9,11,13,15\)，第五个为 \(17\) 或 \(19\)。若六个必需模数有一个缺失，则 \(m_1\le7\)。
+\subh{按最小模数分类}
+令 \(P_o(t)\) 为不超过 \(t\) 的全部奇素数之积，\(\omega(Q)\) 为不同素因子数。表中第三列给出的整数必须整除 \(Q\)。
+\par\smallskip
+\begingroup\small
+\mytable{cc l c c}
+\toprule
+\(\m\)&第二小模数&必需的除数&\(\omega(Q)\)&\(Q\) 的下界\\
+\midrule
+\(3\)&\(\le33\)&\(45\)（DLLY）&---&\(>10^{18}\)\\
+\(5\)&\(\le15\)&\(3P_o(13)\)&\(\ge25\)&\(>10^{38}\)\\
+\(7\)&\(\le13\)&\(3^2\cdot5\cdot7P_o(23)\)&\(\ge65\)&\(>10^{132}\)\\
+\(9\)&\(=11\)&\(3^4\cdot5^2\cdot7\cdot11\cdot13P_o(61)\)&\(\ge301\)&\(>10^{845}\)\\
+\bottomrule
+\closetable\endgroup\par
+\subh{结论的范围}
+Dai、Li、Li、Yi（DLLY）已经给出 \(45\mid Q\) 与 \(m_1\le9\)。本文重点是限制 \(Q\) 的大小以及 \(m_1=9\) 时实际出现的模数。第一行保留 DLLY 的整除结论，以表明本计算不依赖独立工作稿中的 \(7\mid Q\) 主张。
+
+本文尚未排除 \(m_1=9\)，也未解决 Erd\H{o}s--Selfridge 奇数覆盖问题。文中数值已用所附的整数或有理数核验器复算。数学论证仍需独立审查。
+
+\note{阅读顺序\quad 第 1 至 7 节证明无条件下界。第 8 至 10 节处理任意大的周期和其余小模数条件。第 11 节列出复算方法、前人工作和依赖关系。}
+
+\topic{01}{有限周期怎样变成有限搜索}
+\subh{用较小的素数替换坐标}
+全文记 \(p_i\) 为第 \(i\) 个奇素数，故 \(p_1=3\)。取上限 \(M=10^{18}\)，反设 \(Q\le M\)。写 \(Q=\prod_{i=1}^s q_i^{h_i}\)，其中 \(q_i\) 递增。由中国剩余定理，一个剩余类在第 \(i\) 个坐标上只指定最低的若干位 \(q_i\) 进制数字。
+
+把每个 \(q_i\) 换成 \(p_i\le q_i\)。将较小进制中的每位数字原样映入较大进制。一个指定低位的条件，其原像要么为空，要么仍指定相同位数。非空原像的指数向量不变，故模数仍互异，覆盖性质也保留。由此归结到
+\[
+ h_i\ge1,\qquad \prod_{i=1}^s p_i^{h_i}\le M .
+\]
+升高某些指数或添入额外的素数坐标，只扩大可用的模数集。检验时允许给每个缺少的合格模数任添一个类。
+
+\subh{逐坐标给出上界}
+为每个可能的支集大小 \(s\) 从全 \(1\) 向量开始。若部分坐标已经指定，对余下每一坐标分别计算其最大许可指数，计算时将其他尚未指定的指数置为 \(1\)。合并得到一个逐坐标上界，其乘积可以超过 \(M\)。
+
+若第 2、3 节的检验排除这一上界，整棵子树都被排除。否则对首个可增大的坐标枚举全部允许取值，继续递归。所有坐标都不能增加时，留下该向量。最后删除被其他剩余向量逐坐标支配的向量，允许较长的向量支配较短的向量。
+\subh{三轮检验各负责什么}
+\begingroup\small
+\mytable{l r l}
+\toprule
+方法&数量&所用信息\\
+\midrule
+一维递推&2,509 个搜索节点&每个素数的实际指数上限\\
+双分支比较&1,104 个极大向量&每个含 \(3\) 的模数只能选一个分支\\
+联合网格&146 个极大向量&同时保留模 \(3\) 和模 \(5\) 的位置\\
+\bottomrule\closetable\endgroup\par
+
+第一轮剩下 \(2667\) 个向量，取极大元后正好为 \(1250\) 个。后两轮排除全部极大元。这个缩减过程只用覆盖沿支配关系向上传递的性质，不要求任何数值近似对输入单调。
+
+\topic{02}{只向尚未被覆盖的点传递质量}
+按素数递增次序处理，将每个类放在其最大素因子所对应的阶段。在素数 \(p\) 这一步，前面的坐标已选定，尚未命中任何早先的类。设当前命中比例为 \(\alpha\)。取 \(1\le c\le p\)，只在未命中部分保留相对于均匀测度的密度
+\[
+ \kappa(\alpha)=1/\max(1-\alpha,1/c).
+\]
+丢失的质量为 \(g(\alpha)=(1-c+c\alpha)_+\)，其中 \(t_+=\max(t,0)\)。若全部质量的损失小于 \(1\)，就有一个点未被覆盖。
+
+\subh{从一个坐标传到后面的坐标}
+把仍相容的类按删除早先素因子后的模数分组。本阶段的纯幂组 \(p^e\) 有 \(z_e\) 项，后续每个 \(n>1\) 与 \(p^e\) 配对的项数为 \(A_e(n)\)。投影后同一组内的剩余类可不同。先取 \(a=\sum_{e\ge1}p^{-e}z_e\ge\alpha\)。
+
+令 \(\Phi\) 为后续损失的上界泛函，递增且方向凸。后一个条件指对逐分量非负的 \(x,u,v\) 有
+\[
+ \Phi(x+u+v)-\Phi(x+v)\ge\Phi(x+u)-\Phi(x).
+\]
+记 \(H\) 为当前指数上限。定义
+\[
+ S_v=\sum_{e=0}^v A_e,\quad
+ B=\sum_{v=1}^H p^{-v}\big(\Phi(S_v)-\Phi(S_{v-1})\big),\quad
+ V_t=\Phi(A_0)+tB.
+\]
+先计入 \(A_0\)，再按指数不减的次序逐项加入与当前坐标相容的向量。每个第 \(e\) 层的项在保留测度下的质量至多为 \(\kappa(\alpha)p^{-e}\)。由方向凸性，该项增量不超过此前各项都在场时的增量。积分求和，当前及以后损失至多为
+\[
+ g(\alpha)+(1-g(\alpha))\Phi(A_0)+\kappa(\alpha)B.
+\]
+\key{改动所在。} 已经丢失的质量不再承担未来的基线损失。若 \(L\le\Phi(A_0)\)，取 \(R=(1-L)_+\)。以上表达式至多为
+\begin{equation}
+ F=R\,g(a)+V_c-\big(c-\kappa(a)\big)\min\{B,R/c\}. \tag{1}
+\end{equation}
+这是因为先用 \(1-\Phi(A_0)\le R\)，再用 \(a\ge\alpha\) 和 \(B\ge0\)。补齐模数后，所有只含后面素数的模数都在，因此真实前缀处 \(A_0\ge\ind\)，可取 \(L=\Phi(\ind)\)。
+
+\topic{03}{方向凸性与一维递推}
+\subh{为什么可以重复使用式 (1)}
+当 \(R>0\) 时，把 DLLY 引理 3.2 用于 \(\Phi/R\)，截断参数取 \(1/c\)，再乘回 \(R\)。也可直接验证。对固定的 \(a\)，式 (1) 是以下两式的最大值。
+\[
+ Rg(a)+V_{\kappa(a)},\qquad
+ Rg(a)+V_c-(c-\kappa(a))R/c.
+\]
+因 \(1\le t\le p\)，\(V_t\) 是各 \(\Phi(S_v)\) 的凸组合。\(B\) 对 \(A_0\) 递增来自方向凸性，对其他分量递增可由展开系数看出。两式分别逐坐标凸且超模，后式减前式随 \(A\) 递增，故最大值也超模。若两个点分别由不同分支取胜，只要将前式的超模不等式与分支差在逐坐标最大值处的上界相加即可。
+
+固定 \(A\)，在 \(a=1-1/c\) 左边的最大斜率为 \(c^2\min(B,R/c)\le cR\)，右边斜率为 \(cR\)。对 \(a,A\) 的混合差分非负来自 \(\kappa\) 与 \(\min(B,R/c)\) 的单调性。若 \(R=0\)，则 \(F=V_c\)。非负线性合成保留方向凸性，可从末端零函数反向归纳。
+
+\subh{对角上的计算}
+记 \(D_+(z)=\Phi(z\ind)\)。令 \(\sigma=\sum_{e=1}^H p^{-e}\)，取整数门槛 \(k\)，令 \(\delta=k\sigma,\ c=(1-\delta)^{-1}\)。程序检验参数是否在允许范围内。在当前所有权重都为 \(z\) 时
+\[
+ a=z\sigma,\qquad B(z)=\sum_{v=1}^H p^{-v}
+ \big[D_+((v+1)z)-D_+(vz)\big].
+\]
+代入 (1) 就得到当前对角 \(D_p(z)\)。若 \(D_+(z)=Az+B_0\) 对 \(z\ge k_0\) 成立，则对 \(z\ge\max(k,k_0)\)，新对角也仿射，斜率与截距为
+\[
+ A'=A+c\sigma(A+R),\qquad B'_0=B_0-Rc\delta.
+\]
+所以只需保存小整点及两个系数。\(\,D_3(1)<1\) 即排除覆盖。
+
+\key{取整细节。} 一维筛选中，以 \(10^{-24}\) 为单位向上取整。若把 \(z=1\) 处的上界 \(l\) 用于下一步的 \(R\)，先将整个后续泛函替换成 \(\max(\Phi,l)\)。它仍递增方向凸。程序检查表和仿射尾部都不小于该常数。这样就不会把原先的上界误作原泛函的下界。
+
+
+\topic{04}{逐个余因子计算费用}
+先固定前面一小组素数的坐标。每个模数可以写成该组的光滑部分乘以余因子 \(n\)。在某个固定点上，以 \(Z_n\ge1\) 记投影为模数 \(n>1\) 的项数。若该点避开了所有余因子为 \(1\) 的类，其余的类必须在这个纤维上覆盖。
+
+\subh{逐层补满}
+记后续泛函为 \(\Phi\)，对角为 \(D\)。从 \(z\ind\) 到 \((z+1)\ind\) 时，按素数指数由大到小的字典序（大指数在前），每次把一个分量加 \(1\)，记第 \(n\) 分量的增量为 \(a_n(z)\)。在实际输入中只加需要的项，每一步的起点都不超过已填满的比较起点。故
+\[
+ \Phi(Z)\le D(1)+\sum_n\sum_{j=1}^{Z_n-1} a_n(j).
+\]
+增量非负且随 \(j\) 不减。若纤维被覆盖且 \(D(1)<1\)，必有
+\begin{equation}
+ \sum_n K_n(Z_n)\ge1,\qquad K_n(t)=
+ \sum_{j=1}^{t-1}\lambda_n(j),\qquad
+ \lambda_n(j)=\frac{a_n(j)}{1-D(1)} .                         \tag{2}
+\end{equation}
+\subh{有限高度下的增量公式}
+在 \(p\) 阶段令 \(\alpha_e=z\sigma+\sum_{u=e+1}^H p^{-u}\)，\(\eta_e=\kappa(\alpha_e)\)。
+程序检查 \(cB(k)<R\)。因 \(B\) 对各列递增，在 \(z<k\) 的整个填层区间未截断。\(z\ge k\) 时密度已经饱和。若 \(n=p^e n',\ n'>1\)，则
+\begin{equation}
+ a_n(z)=\ind_{e=0}(1-\eta_e/p)a^+_{n'}(z)
+ +\eta_e\!\!\sum_{v=\max(1,e)}^H b_v\,a^+_{n'}((v+1)z+v-e),       \tag{3}
+\end{equation}
+其中 \(a^+\) 表示下一阶段，\(b_v=(p-1)/p^{v+1}\)（\(v<H\)），\(b_H=p^{-H}\)。增量不改变本阶段覆盖比例。若比较指数为 \(v\ge e\)，共 \(v+1\) 列，已有 \(v-e\) 列加满，同一列内部仍用原顺序。
+
+若 \(n=p^e,\ e\ge1\)，当 \(z\ge k\) 时 \(a_n(z)=Rc/p^e\)。当 \(z<k\) 时，令 \(s_v=(v+1)z+(v-e+1)_+\)，则
+\begin{equation}
+ a_n(z)=\big[\kappa(\alpha_e+p^{-e})-\eta_e\big]
+ \sum_{v=1}^H p^{-v}\big[D_+(s_v)-D_+(s_{v-1})\big].             \tag{4}
+\end{equation}
+纯幂在同一列的最后，且 \(\alpha_e+p^{-e}\le\delta\)。本阶段直接损失不变，只有密度因子改变，故得到 (4)。
+
+\topic{05}{同一投放服从三组必要条件}
+写 \(a=h_1\)。按顺序把模 \(3,9,\dots,3^a\) 的类补成互不相交。冲突的较深类已被此前某一类包含，移动它不会丢失覆盖。纯幂的总密度小于 \(1/2\)，每一深度都有可用位置。
+
+删掉模 \(3\) 的类后剩两个分支。令分支 \(0\) 为模 \(9\) 的类所在者，长度以 \(1/9\) 为单位。删去全部纯 \(3\) 幂后，两个分支的长度为
+\[
+ A_0=t,\quad A_1=S-t,\quad S=\frac92+\frac1{2\cdot3^{a-2}},
+ \qquad S-3\le t\le2 .
+\]
+本轮所有 \(a\ge3\)，两个长度都不小于 \(1\)。
+
+\subh{先混合，再对分支的选择取最大}
+在每个剩余点上同时使用三组 (2)。它们在素数 \(5,7\) 上的门槛对分别为
+\((1,2),(1,3),(2,2)\)，其他参数相同。每组独立归一化。对分支 \(i\)，取下表的非负权重，设 \(\ell_{n,i}(j)=\sum_q w_{i,q}\lambda_{n,q}(j)\)。
+
+\mytable{ccc}
+\toprule
+\(t\) 的范围&分支 \(0\) 的权重&分支 \(1\) 的权重\\
+\midrule
+\([S-3,7/4]\)&\(195,34,35\)&\(90,0,110\)\\
+\([7/4,2]\)&\(220,0,0\)&\(200,0,0\)\\
+\bottomrule\closetable
+
+对固定余因子 \(n\)，每一深度 \(d=1,\ldots,a\) 至多有一个模数 \(3^dn\)。深度 \(1\) 选中分支 \(i\) 会占满其长度 \(A_i\)。深度 \(d\ge2\) 在选中的分支中至多占 \(3^{2-d}\)。若该分支已有 \(j-1\) 项，按 \(\ell_{n,i}(j)\) 乘上长度上限收费。真正相遇的前项只会更少，费用随项数递增，故这是上界。
+
+在所有分配上取最大得到 \(L_n\)。只需保存当前分支 \(0\) 被选的次数就能动态规划。三组不等式共享每个 \(3^dn\) 的同一个分支，不能各自重选。覆盖要求
+\[
+ \sum_n L_n\ \ge\ \sum_i A_i\sum_q w_{i,q}.
+\]
+左端是 \(t\) 的凸函数，右端仿射，检验每段两个端点就够了。完整版由此排除 \(1104\) 个极大向量，短版的 \(67\) 个全部在这里得到排除。
+
+\topic{06}{同时看模 3 和模 5 的位置}
+对余下的 \(146\) 个向量，令 \(a=h_1,\ b=h_2\)。固定两个坐标，在计算中使用从 \(7\) 开始的 (2)。对每个余因子 \(n>1\)，有
+\[
+ Z_n(s)=1+\!\!\sum_{\substack{0\le i\le a,\;0\le j\le b\\(i,j)\ne(0,0)}}\ind_{R_{ij,n}}(s).
+\]
+\(R_{ij,n}\) 是模 \(3^i5^jn\) 的类在小素数坐标上的直积。其两条边分别是模 \(3^i\)、模 \(5^j\) 的类。每对指数只有一次投放。
+
+\subh{从纯幂和混合类中留下直积}
+先删去模 \(3,9,5\) 的类，留下两行四列。两行的宽分别为 \(2/9,1/3\)，每列高 \(1/5\)。按以下顺序选取一个初始段，略过超过指数上限的项。
+\[
+15,\quad 27,\quad 25,\quad 45,\quad 75,\quad 135,\quad 125,\quad 81,\quad 375 .
+\]
+下图取网格中最大比值出现的高度向量 \((5,3,2,2,1,1,1,1,1,1,1)\) 所用的标记。
+\begin{center}\includegraphics[width=.98\linewidth]{slices.pdf}\end{center}
+模 \(45,135\) 在指定格删去宽 \(1/9,1/27\) 的条带。模 \(75,375\) 在指定格删去高 \(1/25,1/125\) 的条带。纯幂则扣去整行或整列的相应宽高。已被删去的类可以另放到任一有效位置。若条带重叠，允许在当地额外裁去相应宽高。
+
+记每格所得宽高为 \(x_t,y_t\)，取 \(0\le w_t\le1\)。混合模数 \(3^i5^j,\ i,j\ge1\) 的总密度上界是 \((1-3^{-a})(1-5^{-b})/8\)。扣掉已标记混合模数的倒数，余量记为 \(d_0\)。未覆盖点的加权质量至少为
+\[
+ L=\sum_t w_tx_ty_t-d_0 .
+\]
+
+\topic{07}{分层集中投放与周期下界}
+\subh{把连续的宽高变化化为顶点}
+在每格内，将每个投放集合的两轴分别压向起点，边长取 \(\min(x_t,3^{-i})\)、\(\min(y_t,5^{-j})\)。对计数的递增凸函数，这只会提高积分。可先固定一轴，对另一轴按长度不增逐项累加，使用第 2 节的嵌套初段比较，再交换两轴重复一次。
+
+未标记的纯幂扣减量各位于一个单纯形。只要各格的宽高不跨过幂倒数的内部折点，固定投放的积分就分别仿射。程序逐格检验这一点。取最大后分别凸，所以只需把纯幂余量分别全扣在一行和一列，检验全部顶点。同一段标记的各顶点使用相同权重。
+
+\subh{每层如何取上界}
+在局部坐标 \(3^{-i-2}<\xi\le3^{-i-1}\)、\(5^{-j-2}<\eta\le5^{-j-1}\) 上分层，\(0\le i<a,\ 0\le j<b\)。各轴最后一层的下端点取零。对每个余因子，固定指数对 \((1,0),(0,1),(1,1)\) 的目标行、列、格，所有层共用这些位置。
+
+还剩 \(i\) 个选行项、\(j\) 个选列项和 \(r=ij+i+j\) 个选格项。固定另外两类时，积分关于一类的投放次数向量是凸函数。把该向量写成其全部次数集中到单一位置的凸组合，系数就是各位置所得比例。依次处理三类，得到三个独立随机目标的期望上界。
+
+枚举指数对 \((2,0),(0,2),(2,1)\) 的跨层共用位置，分别在对应项出现时保留 \(1/i,1/j,1/r\) 的指定概率，其他概率上取自由最大值。先将各层相加，最后才对六个固定位置取最大。把各余因子的费用积分上界相加得 \(U\)。若覆盖，由 (2) 必有 \(U\ge L\)。
+\subh{严格比较的结果}
+\begingroup\small
+\mytable{lcc}
+\toprule
+上界（向上取整）& \(M=10^{16}\)& \(M=10^{18}\)\\
+\midrule
+一维损失&0.999969768073&0.999999094797\\
+双分支费用与需求之比&0.993718483317&0.999771756958\\
+网格比值 \(U/L\)&不需要&0.999617640703\\
+\bottomrule\closetable\endgroup\par
+
+完整版共使用 \(755\) 组权重，核验 \(5890\) 个顶点。所有值严格小于 \(1\)，故 \(\boldsymbol{Q>10^{18}}\)。具体的分支生成和取整界见 \prog{period/README.md}。
+
+
+\topic{08}{任意大的周期与遗漏的模数}
+对无上限的情形，仍从每个有限覆盖出发。可把全部小素数幂补到任意足够高的有限高度，随后用无穷几何分布控制有限截断。
+\subh{先抽取三进制坐标}
+纯 \(3\) 幂类占比不超过允许幂倒数的和 \(u\le1/2\)。在剩余点上均匀抽取，每个模 \(3^j\) 的类质量至多为 \(3^{-j}/(1-u)\)。比较时便可用一个满足这一尾概率的随机指数 \(T_3\)。
+
+当单独的 \(p\) 被排除，保留一个形式上的占位项，并在该阶段减去 \(1/p\)。若排除 \(3p\)，相应权重从起点就为零。完整的对角输入为 \(x=\prod_{q<p}(1+T_q)\)，少掉的 \(3p\) 只在 \(T_3\ge1\) 时缺一份。以 \(3,5,7,15\) 都缺失为例，在 \(5\) 阶段输入变成
+\[
+ a=\frac x4-\frac15-\frac{\ind_{\{x\ge2\}}}{5}.
+\]
+最后一项保留了模数 \(15\) 本身缺失的信息。计算得到总损失不超过 \(0.98889089\)，所以 \(m_1\ge9\) 时必有 \(15\in\D\)。
+\subh{控制大素数尾部}
+在截点 \(N\) 以后取 \(c=2\)。因 \(2(s-1/2)_+\le32s^3/27\)，每一步的损失至多为 \(32x^3/(27(p-1)^3)\)。独立比较指数的三阶矩乘数为
+\[
+ 1+2\left(\frac7{p-1}+\frac{12}{(p-1)^2}+\frac6{(p-1)^3}\right)
+ \le 1+\frac{15}{p-1}.
+\]
+令 \(b=\pi(N)-1\)，取 \(6<\ell\le\log b\)。DLLY 引理 2.10 给出尾部上界
+\[
+ \frac{32x^3}{27b^2\ell^2(2\ell-12)}.
+\]
+一维检验取 \(N=200000,\ \ell=9.7\)。联合检验取 \(N=10^6,\ \ell=11\)。各步同时维护 \(Ax+Cx^3\) 形式的全局上界。对有限表以外的乘数，使用几何分布的精确一阶矩与三阶矩，细节见 \prog{proof.md}。
+
+\subh{第二小模数}
+固定 \(m_1\)，若 \(m_2\ge M\)，可把 \(3\) 到 \(M-2\) 中除 \(m_1\) 外的全部奇数排除。按上法对每个遗漏项扣减。四次检验所得的上界如下，因而 \(m_2\le33\)。\par
+\begingroup\small
+\mytable{lcccc}\toprule
+\((m_1,M)\)&\((3,35)\)&\((5,17)\)&\((7,15)\)&\((9,17)\)\\\midrule
+损失上界&0.98691840&0.97280903&0.99793694&0.93036264\\
+\bottomrule\closetable\endgroup\par
+
+\topic{09}{如何在大素数与小素数之间接续}
+联合检验把 \(3,5\) 作为两个固定坐标，从 \(7\) 开始计算费用。先处理不小于 \(37\) 的素数，给出其对角的递增凸上界 \(D_*\)。程序把各节点向上取整，并把折线斜率抬至非递减，足以控制节点之间的凸函数。以下说明为何可以只传递对角数据。
+\subh{对角替换引理}
+设 \(H\) 为有限维递增方向凸泛函，在正整点对角上 \(H(k\ind)\le D_*(k)\)。则存在一个在 \(Z\ge\ind\) 的所有整数向量上控制 \(H\) 的递增方向凸泛函，其正整点对角恰是 \(D_*(k)\)。
+
+\key{证明。} 先把 \(H\) 替换成 \(\max\{H,D_*(1)\}\)。按第 4 节逐层补满，把增量写成非负阶跃之和。令 \(h_r(t)=(t-r)_+\)，则
+\[
+ H(Z)\le D_*(1)+\sum_{n,r}b_{n,r}h_r(Z_n),\qquad b_{n,r}\ge0 .
+\]
+等号在整点对角上成立。记 \(b_r=\sum_n b_{n,r}\)，并用 \(b_r^*\) 表示 \(D_*\) 的相同差分，即首个前向差和以后的二阶差。于是
+\(\sum_r b_r h_r(k)\le\sum_r b_r^*h_r(k)\)。
+
+固定正整数 \(M\)，欲把 \(b_r^*\) 分给各分量，使每个分量自己的折线在所有 \(k\le M\) 处都不降低。可取值集合是紧凸集。若不能同时满足，有限维凸分离给出非负权 \(\lambda_{n,k}\)，令
+\[
+ l(r)=\max_n\sum_{k=1}^M\lambda_{n,k}(k-r)_+ .
+\]
+将每份 \(b_r^*\) 给达到最大值的分量，所获加权和为 \(\sum_r b_r^*l(r)\)。但 \(l(r)\) 递减、凸，且 \(r\ge M\) 时为零，因而在整数上是各 \((k-r)_+\) 的非负线性组合。故所获加权和不小于 \(\sum_r b_r l(r)\)，进而不小于原来的加权和，矛盾。逐坐标取收敛子列可使分配对一切 \(M\) 同时成立。所得分离形式的和即为所求。\hfill\(\square\)
+
+\subh{如何实际使用}
+式 (3) 的输入若是一个单位阶跃，输出仍递增，故在折点系数上是非负线性变换。同一折点在各个余因子中的份额可以沿相同的小素数指数路径同比例传递。由费用积分上界的正齐次性和次可加性，可把比例相同的部分共同计费。未合并的部分从对角总差分中扣除已用份额后，逐折点计费。
+
+\topic{10}{最小模数的例外分支}
+\subh{强制具体模数出现}
+对于 \(\m\ge9\) 的检验，模 \(3\) 和模 \(5\) 的单独类均不存在，初始网格是三行五列。删去模 \(9\) 的类后行宽分别为 \(2/9,1/3,1/3\)。其余过程与第 6、7 节相同，指数不再有上限。前 \(16\) 个折点在网格中按位置计费，较高的折点以整个均匀空间的凸比较控制。
+
+每项检验的余量指剩余质量下界减去全部归一化费用上界，已扣掉各尾项，向下取九位小数。以下为部分关键检验。
+\par\smallskip
+\begingroup\small
+\mytable{lrr}
+\toprule
+反设&顶点数&最小余量下界\\
+\midrule
+\(m_1\ge5,\ 13\nmid Q\)&144&0.002606404\\
+\(m_1\ge7,\ 23\nmid Q\)&180&0.003021214\\
+\(m_1\ge7,\ 49\nmid Q\)&180&0.002065980\\
+\(m_1\ge9,\ 11\notin\D\)&390&0.001326539\\
+\(m_1\ge9,\ 13\notin\D\)&600&0.000702853\\
+\(m_1\ge9,\ \{17,19\}\cap\D=\varnothing\)&600&0.001064015\\
+\(m_1\ge9,\ 21\notin\D\)&285&0.004041068\\
+\(m_1\ge9,\ 27\notin\D\)&60&0.001239053\\
+\(m_1\ge9,\ 61\nmid Q\)&390&0.001711140\\
+\bottomrule\closetable\endgroup\par
+
+若 \(9\notin\D\)，可用包含模 \(27\) 类的模 \(9\) 类替换它。新覆盖仍互异且最小模数至少为 \(9\)，却不再有 \(27\)，与上表矛盾。若 \(a_{27}\equiv a_9\bmod9\)，也可直接删去 \(27\)。与第 8 节合并，得首页的六个必需模数。此外，\(17,19\) 至少出现一个，故第五个模数不超过 \(19\)。
+\subh{从素因子个数到周期}
+在 \(\m\ge9\) 时，若 \(11\le q<61\) 是缺失的素数，把 \(q\) 之后至 \(61\) 的各素数向前移一位，按第 1 节作数字嵌入，则得到不含因子 \(61\) 的反例。故此段素数都不可缺。对有限支集同样压缩。检验排除了 \(\m\ge5,7,9\) 时分别至多有 \(24,64,300\) 个不同素因子的情形，其中最后一次的最小余量至少为 \(0.000018527\)。特别地，当 \(\m\ge9\) 时，
+\[
+ Q\ge3^4\cdot5^2\cdot7\cdot11\cdot13\prod_{i=1}^{301}p_i>10^{845}.
+\]
+所有素数幂的上限处理、几何误差和整段证书见 \prog{grid/README.md}。
+
+\topic{11}{复算、资料与结论边界}
+\subh{从短版开始}
+解压证明包，在根目录用 Python 3.10 或更新版本运行下表命令。Python 部分只用标准库。完整网格检验还需要支持 C++17 和 \texttt{\_\_int128} 的 GCC。不要关闭断言。各程序只在本地运行，不向外部服务发送数据。
+\par\smallskip
+\begingroup\small
+\mytable{l l}
+\toprule
+命令&覆盖的结论\\
+\midrule
+\prog{python -B period/check.py --short}&纯 Python 排除 \(Q\le10^{16}\)\\
+\prog{python -B period/check.py}&完整排除 \(Q\le10^{18}\)\\
+\prog{python -B verify.py}&第二小模数界，强制出现 \(15\) 等\\
+\prog{python -B grid/check.py}&联合网格、素数幂与支集大小\\
+\prog{python -B grid/bounds.py}&由素数表复算三个周期下界\\
+\bottomrule\closetable\endgroup\par
+两套 \prog{check.py} 使用各自目录中的程序，临时编译 C++ 文件，自动检查权重和标记是否覆盖所有要求的情形。程序所用权重由数值搜索选取，最终不等式只用整数及有理数。完整复算可能需要较长时间。
+
+\subh{与已有工作的关系}
+\textbf{[1]}\quad X. Dai, H. Li, J. Li, S. Yi,
+\href{https://arxiv.org/abs/2611.15110}{\emph{On the moduli of distinct covering systems}}, 2026.
+使用其方向凸比较框架和素数尾项引理。计算说明以该文定理 1.1、1.2 为起点。
+
+\textbf{[2]}\quad \href{https://hexagonmath.org/pdf/2612.01077v1}{MathLab, \emph{The least common multiple of an odd distinct covering exceeds \(10^{15}\)}}, 2026.
+该工作采用有限高度、三进制分支及模 \(15\) 类的条件化。第 5 节改用同一投放在多组参数表中的共同约束。
+
+\textbf{[3]}\quad \href{https://github.com/La5u/odd-covering-systems}{L. Shin, \emph{Every distinct odd covering system has a modulus divisible by 7}}, 2026 年 12 月工作稿。
+该工作提出按余因子联合计费及分块估计，并主张 \(7\mid Q\)，与 [1] 合并即为 \(315\mid Q\)。本文借用其方法，无条件周期下界和分类表的证明均未假定该主张。
+
+\subh{对已有工作稿的复算范围}
+对 [3] 复跑了作者的数值核验。全部 \(1654\) 个终端分支和 \(322532\) 个乘积配置代表的结果与原记录一致。最大比值约为 \(0.999999803\)。这只核对了证书计算，数学归约仍来自该工作稿。版本和运行记录见 \prog{shin-replay.md}。
+
+\sep
+\note{本文是一份附带可执行证书的研究记录。完整分支、公式与源码见证明包，未经同行评议或证明助理形式化验证。对已有资料的检索不能确立首创性。}\label{last}
+\end{document}
+
+
+
+

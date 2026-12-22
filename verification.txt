@@ -1,0 +1,144 @@
+本地复算输出汇编
+Windows | Python 3.14.6 | GCC 13.2.0
+计时、空行和下载信息不作为数学输入。
+两组补充检验 m913、m91719 分开运行，复用了同一份已生成的大素数表。
+打包的 check.py 从头重建该表，不需要缓存。
+
+[period/check.py --short]
+Scalar certificates: 656 largest upper bound 999969768072913648238354 / 1000000000000000000000000 remaining 104
+Maximal profiles 67 two branches 67 grid 0
+Two branches: maximum upper bound in units of 10^-12: 993718483317
+PASS Q > 10^16
+
+[period/check.py]
+Scalar certificates: 2509 largest upper bound 999999094796876374193767 / 1000000000000000000000000 remaining 2667
+Maximal profiles 1250 two branches 1104 grid 146
+Two branches: maximum upper bound in units of 10^-12: 999771756958
+1 / 146 grid profiles, 16 vertices
+6 / 146 grid profiles, 148 vertices
+11 / 146 grid profiles, 308 vertices
+16 / 146 grid profiles, 468 vertices
+21 / 146 grid profiles, 628 vertices
+26 / 146 grid profiles, 932 vertices
+31 / 146 grid profiles, 1108 vertices
+36 / 146 grid profiles, 1192 vertices
+41 / 146 grid profiles, 1284 vertices
+46 / 146 grid profiles, 1460 vertices
+51 / 146 grid profiles, 1732 vertices
+56 / 146 grid profiles, 2394 vertices
+61 / 146 grid profiles, 2586 vertices
+66 / 146 grid profiles, 2746 vertices
+71 / 146 grid profiles, 2858 vertices
+76 / 146 grid profiles, 3018 vertices
+81 / 146 grid profiles, 3338 vertices
+86 / 146 grid profiles, 3482 vertices
+91 / 146 grid profiles, 3618 vertices
+96 / 146 grid profiles, 4306 vertices
+101 / 146 grid profiles, 4466 vertices
+106 / 146 grid profiles, 4562 vertices
+111 / 146 grid profiles, 4754 vertices
+116 / 146 grid profiles, 4898 vertices
+121 / 146 grid profiles, 5010 vertices
+126 / 146 grid profiles, 5330 vertices
+131 / 146 grid profiles, 5426 vertices
+136 / 146 grid profiles, 5650 vertices
+141 / 146 grid profiles, 5794 vertices
+146 / 146 grid profiles, 5890 vertices
+Grid: maximum upper bound in units of 10^-12: 999617640703 (5, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1) (1, 1, 1)
+PASS Q > 10^18
+
+[verify.py]
+Grid, primes, scaled tail coefficient 1011 17984 526364677187790025275
+m>=5, missing prime 5            45791881 / 100000000
+m>=5, missing prime 7            71227722 / 100000000
+m>=5, missing prime 11           95821786 / 100000000
+m>=5, v_3 <= 1                   72512583 / 100000000
+m>=7, missing prime 5            45791881 / 100000000
+m>=7, missing prime 7            59688789 / 100000000
+m>=7, missing prime 11           81231130 / 100000000
+m>=7, missing prime 13           87798812 / 100000000
+m>=7, missing prime 17           96133116 / 100000000
+m>=7, missing prime 19           98670474 / 100000000
+m>=7, v_3 <= 2                   93082745 / 100000000
+m>=7, v_5 <= 1                   94814323 / 100000000
+m>=9, missing prime 5            40666571 / 100000000
+m>=9, missing prime 7            59688789 / 100000000
+m>=9, missing prime 11           73838569 / 100000000
+m>=9, missing prime 13           80005854 / 100000000
+m>=9, missing prime 17           87715872 / 100000000
+m>=9, missing prime 19           90040955 / 100000000
+m>=9, missing prime 23           93832669 / 100000000
+m>=9, missing prime 29           97300472 / 100000000
+m>=9, missing prime 31           98083326 / 100000000
+m>=9, missing prime 37           99912438 / 100000000
+m>=9, v_3 <= 3                   98332984 / 100000000
+m>=9, v_5 <= 1                   86232434 / 100000000
+m>=9, v_7 <= 1                   95543853 / 100000000
+m>=9, missing modulus 15         98889089 / 100000000
+m=3, second >= 35                98691840 / 100000000
+m=5, second >= 17                97280903 / 100000000
+m=7, second >= 15                99793694 / 100000000
+m=9, second >= 17                93036264 / 100000000
+
+[grid/check.py, first 14 cases]
+0 999983
+10000 862061
+20000 726137
+30000 592121
+40000 460561
+50000 331183
+60000 206347
+70000 87541
+tails (units 10^-10) 113336 2615684
+m5 checking 144 geometries and 56 prices
+m5 minimum margin (units 10^-9) 2606404 at (1, 0, 1, -1, -1, -1, -1) 0 1
+tails (units 10^-10) 127480 2855769
+m7 checking 180 geometries and 56 prices
+m7 minimum margin (units 10^-9) 3021214 at (1, 0, 1, -1, -1, -1, -1) 0 2
+tails (units 10^-10) 126010 2852303
+m9 checking 60 geometries and 56 prices
+m9 minimum margin (units 10^-9) 1239053 at (1, 0, 1, -1, -1, -1, -1) 0 1
+tails (units 10^-10) 123064 2801886
+m911 checking 390 geometries and 56 prices
+m911 minimum margin (units 10^-9) 1326539 at (1, 0, 1, 0, 2, -1, -1) 0 1
+tails (units 10^-10) 119311 2743376
+m921 checking 285 geometries and 48 prices
+m921 minimum margin (units 10^-9) 4041068 at (1, 0, 1, 1, 2, -1, -1) 0 3
+tails (units 10^-10) 129040 2861768
+m749 checking 180 geometries and 54 prices
+m749 minimum margin (units 10^-9) 2065980 at (1, 0, 1, -1, -1, -1, -1) 0 1
+tails (units 10^-10) 122185 2772667
+m9121 checking 180 geometries and 55 prices
+m9121 minimum margin (units 10^-9) 1228179 at (1, 0, 1, -1, -1, -1, -1) 0 2
+tails (units 10^-10) 122994 2789936
+m9169 checking 390 geometries and 56 prices
+m9169 minimum margin (units 10^-9) 1187235 at (1, 0, 1, 0, 0, 0, 1) 0 2
+tails (units 10^-10) 126010 2852303
+m9125 checking 36 geometries and 56 prices
+m9125 minimum margin (units 10^-9) 9912527 at (1, 0, 1, -1, -1, -1, -1) 0 0
+tails (units 10^-10) 126010 2852303
+m9243 checking 390 geometries and 56 prices
+m9243 minimum margin (units 10^-9) 1050091 at (1, 0, 1, 0, 2, -1, -1) 0 3
+tails (units 10^-10) 120451 2669583
+m9p61 checking 390 geometries and 56 prices
+m9p61 minimum margin (units 10^-9) 1711140 at (1, 0, 1, 2, 0, -1, -1) 0 2
+tails (units 10^-10) 74925 467784
+tf5_24 checking 312 geometries and 56 prices
+tf5_24 minimum margin (units 10^-9) 1720070 at (1, 0, 1, 0, 0, 1, 1) 0 1
+tails (units 10^-10) 104162 1345958
+tf7_64 checking 390 geometries and 56 prices
+tf7_64 minimum margin (units 10^-9) 896209 at (1, 0, 1, 0, 2, -1, -1) 0 1
+tails (units 10^-10) 113913 2136340
+tf9_300 checking 540 geometries and 56 prices
+tf9_300 minimum margin (units 10^-9) 18527 at (1, 0, 1, 0, 0, 1, 1) 0 2
+All requested checks passed.
+
+[grid, m913]
+tails (units 10^-10) 123614 2811377
+m913 checking 600 geometries and 97 prices
+m913 minimum margin (units 10^-9) 702853 at (1, 0, 1, 0, 0, 1, 1) 0 2
+
+[grid, m91719]
+tails (units 10^-10) 123478 2808764
+m91719 checking 600 geometries and 134 prices
+m91719 minimum margin (units 10^-9) 1064015 at (1, 0, 1, 0, 0, 1, 1) 0 1

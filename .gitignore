@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.o
+*.obj
+*.aux
+*.out
+*.log
+*.synctex.gz
+.DS_Store
