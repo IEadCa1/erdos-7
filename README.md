@@ -6,7 +6,7 @@
 
 ## 主要结论
 
-假设这样的覆盖存在。记模数集为 $\mathcal D$，将模数排为 $m_1 \lt m_2 \lt \cdots$，令 $Q=\operatorname{lcm}(\mathcal D)$。草稿给出的计算辅助必要条件包括
+假设这样的覆盖存在。记模数集为 $\mathcal D$，将模数排为 $m_1 \lt m_2 \lt \cdots$，用 $Q$ 表示所有模数的最小公倍数。草稿给出的计算辅助必要条件包括
 
 $$
 Q \gt 10^{18}, \qquad m_2\le 33.
