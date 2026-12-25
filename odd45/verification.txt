@@ -1,0 +1,384 @@
+Local arithmetic checks for the odd covering profile, 24-25 December 2026 UTC
+Python 3.15.1, GCC 16 and Apple Clang, Apple silicon. Command paths have been normalized.
+The primary checks use standard Python with assertions enabled and C++17.
+Optional cross-checks used gmpy2 2.3.2. Optional examples used NumPy 2.5.5
+and SciPy 1.18.1. The Lean source/replay records are under lean/verified/.
+These are program runs, without external peer review of the reductions.
+
+$ OMP_NUM_THREADS=4 python3 -B -u verify_all.py
+Independent short computations
+scalar 31 minimum 3 0.999102792365
+scalar 48 minimum 5 0.715871999166
+51 primes through 239 denominator bits 47974
+D(1)...D(6) 0.024997934777 0.323780845543 1.241120002995 2.602566943951 4.307087284212 6.101841159277
+shape (0, 0, 1) masses [12, 26, 10, 4, 0, 4] 0.999055529363 rounded gap 52872
+shape (0, 2, 0) masses [12, 16, 6, 3, 0, 3] 0.976010326842 rounded gap 959575
+shape (0, 2, 1) masses [12, 16, 6, 3, 0, 3] 0.976010326842 rounded gap 959575
+shape (1, 0, 0) masses [33, 47, 20, 8, 0, 9] 0.996599466950 rounded gap 397825
+shape (1, 0, 1) masses [19, 27, 11, 5, 0, 5] 0.990916479694 rounded gap 608575
+shape (1, 2, 1) masses [5, 6, 2, 2, 0, 1] 0.991055612520 rounded gap 143106
+PASS: at least 50 primes greater than 5 for the capped class
+5 absent from prime support 2320457657551159083779 < 3000000000000000000000 gap 679542342448840916221
+9 does not divide Q 29902214817519859602501 < 30000000000000000000000 gap 97785182480140397499
+modulus 3 absent under the caps 27582522179857706799810 < 32000000000000000000000 gap 4417477820142293200190
+PASS
+PASS uniform-order obstruction 91 groups 7 intervals
+Lower ratio 3360806405605967882776 / 3360000000000000000000 at least 1000240001 / 1000000000
+Synchronized obstruction
+Odd primes 9591 largest 99991 slope nodes 575
+Joint atoms 39 mass 1000000000 forms at 11 389
+k23 1 endpoints checked 2805 blocks 4
+k23 2 endpoints checked 5610 blocks 16
+k23 3 endpoints checked 8415 blocks 47
+k23 4 endpoints checked 11220 blocks 118
+k23 5 endpoints checked 14025 blocks 209
+k23 6 endpoints checked 16830 blocks 310
+k23 7 endpoints checked 19635 blocks 407
+k23 8 endpoints checked 22440 blocks 507
+k23 9 endpoints checked 25245 blocks 583
+k23 10 endpoints checked 28050 blocks 635
+k23 11 endpoints checked 30855 blocks 667
+k23 12 endpoints checked 33660 blocks 681
+k23 13 endpoints checked 36465 blocks 690
+k23 14 endpoints checked 39270 blocks 697
+k23 15 endpoints checked 42075 blocks 701
+k23 16 endpoints checked 44880 blocks 704
+k23 17 endpoints checked 47685 blocks 707
+k23 18 endpoints checked 50490 blocks 708
+k23 19 endpoints checked 53295 blocks 709
+k23 20 endpoints checked 56100 blocks 710
+k23 21 endpoints checked 58905 blocks 711
+PASS two exposure tests with the same distribution at ratio 10008 / 10000
+Forward test with all real parameters
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+Hinge floors 47/36 8/13 20/71 1/8 1/16
+Hinge obstruction 547 98
+Orbit 0 hinge expectations 458/375 421/750 141/500 97/750 19/300
+Orbit 1 hinge expectations 573/500 82/125 89/250 8/125 4/125
+Orbit 2 hinge expectations 949/750 227/375 121/500 67/750 0
+Orbit 3 hinge expectations 461/375 17/30 17/60 17/150 17/300
+Prefix length 0 tests 4 divided 4 children 20
+Prefix length 1 tests 20 divided 7 children 63
+Prefix length 2 tests 63 divided 7 children 77
+Prefix length 3 tests 77 divided 3 children 45
+Prefix length 4 tests 45 divided 0 children 0
+Closed leaves 188 last (1019, 2, (2, 3, 3))
+PASS common law, all 168 parameters, normalized lower ratio 1001/1000
+Finite prime counts
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+n170 height at 7 unlimited number of primes 170 last prime 1019
+First pass 4912 orbits; 765 require Z_11; 280733 remaining placements; 168150 paired orbits; largest closed ratio 0.999999993586
+Nonnegative decomposition 5258 to 299 convex prices
+Verified 20000 of 168150 rows
+Verified 40000 of 168150 rows
+Verified 60000 of 168150 rows
+Verified 80000 of 168150 rows
+Verified 100000 of 168150 rows
+Verified 120000 of 168150 rows
+Verified 140000 of 168150 rows
+Verified 160000 of 168150 rows
+Verified 168150 of 168150 rows
+Rank 2 rows 168150 further splits 724 remaining placements 53421 orbits 37419
+Largest closed ratio 0.999999991421 456017116087513088/456017120000000000 shape and loads 3 2243334113113113 2211121242242353 2423353121122121
+Nonnegative decomposition 3116 to 300 convex prices
+Verified 20000 of 37419 rows
+Verified 37419 of 37419 rows
+Rank 3 rows 37419 further splits 0 remaining placements 0 orbits 0
+Largest closed ratio 0.999919676860 6032238056773316148/6032722624000000000 shape and loads 3 2234334113113113 1211131242242353 3542242121121121
+PASS n170 at least 169 prime divisors greater than 5
+c350 height at 7 2 number of primes 350 last prime 2371
+First pass 4912 orbits; 779 require Z_11; 283048 remaining placements; 167485 paired orbits; largest closed ratio 0.999999994372
+Nonnegative decomposition 5455 to 299 convex prices
+Verified 20000 of 167485 rows
+Verified 40000 of 167485 rows
+Verified 60000 of 167485 rows
+Verified 80000 of 167485 rows
+Verified 100000 of 167485 rows
+Verified 120000 of 167485 rows
+Verified 140000 of 167485 rows
+Verified 160000 of 167485 rows
+Verified 167485 of 167485 rows
+Rank 2 rows 167485 further splits 421 remaining placements 27946 orbits 19644
+Largest closed ratio 0.999999923373 548817217945271268/548817260000000000 shape and loads 3 3352223113113113 1211121242242363 2111211422422633
+Nonnegative decomposition 3236 to 300 convex prices
+Verified 19644 of 19644 rows
+Rank 3 rows 19644 further splits 0 remaining placements 0 orbits 0
+Largest closed ratio 0.999974934298 7266974947602316596/7267157104000000000 shape and loads 3 1121112224225335 2523353121121121 2244335112112112
+PASS c350 at least 349 prime divisors greater than 5
+Rebuilding the unrestricted prime grid
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+Finite support 105 last prime 577
+  (0, 0, 1)   17 sites   934 orbits   0.995380876603
+  (0, 2, 0)   17 sites   438 orbits   0.992873644055
+  (0, 2, 1)   17 sites   1126 orbits   0.993456880267
+  (1, 0, 0)   16 sites   388 orbits   0.999561371006
+  (1, 0, 1)   16 sites   1002 orbits   0.995250096116
+  (1, 2, 1)   16 sites   1024 orbits   0.994457932131
+PASS n105    4912 orbits   0.999561371006   230898676702341194/231000000000000000   shape 3   z=2234334113113113
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+Finite support 128 last prime 727
+First pass 4912 orbits; 41 require Z_11; 3014 remaining placements; 1208 paired orbits; largest closed ratio 0.999999268533
+  shape 0  66 paired rows  0.983256604975
+  shape 3  1039 paired rows  0.999419635890
+  shape 4  98 paired rows  0.987933197849
+  shape 5  5 paired rows  0.979902762379
+PASS n128    1208 paired orbits   0.999419635890   390497157859771790/390723920000000000   shape 3   z=2234334113113113  t=1211121242252353
+Finite support 220 last prime 1381
+First pass 4912 orbits; 67 require Z_11; 5067 remaining placements; 2212 paired orbits; largest closed ratio 0.999998955688
+  shape 0  146 paired rows  0.985976227871
+  shape 3  1825 paired rows  0.999622012597
+  shape 4  214 paired rows  0.988225765829
+  shape 5  27 paired rows  0.980260326420
+PASS c220    2212 paired orbits   0.999622012597   281790206575676240/281896760000000000   shape 3   z=2234334113113113  t=1211121242252353
+Unbounded support; grid cutoff 320000 nodes 2112
+First pass 4912 orbits; 54 require Z_11; 2977 remaining placements; 1263 paired orbits; largest closed ratio 0.999999985249
+  shape 0  233 paired rows  0.986730678952
+  shape 3  927 paired rows  0.997382365262
+  shape 4  95 paired rows  0.987097664738
+  shape 5  8 paired rows  0.979654246658
+PASS gap37   1263 paired orbits   0.997382365262   390965987914077068/391992080000000000   shape 3   z=2234334113113113  t=1211121242252353
+  (0, 0, 1)   17 sites   934 orbits   0.994748550018
+  (0, 2, 0)   17 sites   438 orbits   0.992663461027
+  (0, 2, 1)   17 sites   1126 orbits   0.992663461027
+  (1, 0, 0)   16 sites   388 orbits   0.994479936393
+  (1, 0, 1)   16 sites   1002 orbits   0.993916359995
+  (1, 2, 1)   16 sites   1024 orbits   0.994427205004
+PASS no7     4912 orbits   0.994748550018   229786915054147758/231000000000000000   shape 0   z=01000211221123223
+  (0, 0, 1)   20 sites   1024 orbits   0.996209629809
+  (0, 3, 0)   20 sites   438 orbits   0.994116535523
+  (0, 3, 1)   20 sites   1126 orbits   0.994664173958
+PASS no9     2588 orbits   0.996209629809   230132792646702864/231008400000000000   shape 0   z=14113113222322233334
+  (-1, 0, 0)   19 sites   540 orbits   0.998044155126
+  (-1, 2, 0)   19 sites   600 orbits   0.994160830794
+PASS no15    1140 orbits   0.998044155126   230539816262972602/230991600000000000   shape 0   z=1121112322342234334
+  (0, 0, 1)   17 sites   934 orbits   0.968537477908
+  (0, 2, 0)   17 sites   438 orbits   0.945655960131
+  (0, 2, 1)   17 sites   1126 orbits   0.945655960131
+  (1, 0, 0)   16 sites   388 orbits   0.965986042221
+  (1, 0, 1)   16 sites   1002 orbits   0.965464781547
+  (1, 2, 1)   16 sites   1024 orbits   0.971763960347
+PASS cap7    4912 orbits   0.971763960347   224469312022858464/230991600000000000   shape 5   z=1112111224224435
+  (0, 0, 1)   17 sites   934 orbits   0.994504477072
+  (0, 2, 0)   17 sites   438 orbits   0.992576959242
+  (0, 2, 1)   17 sites   1126 orbits   0.992154276432
+  (1, 0, 0)   16 sites   388 orbits   0.994174464808
+  (1, 0, 1)   16 sites   1002 orbits   0.994146453322
+  (1, 2, 1)   16 sites   1024 orbits   0.994071111687
+PASS gap31   4912 orbits   0.994504477072   229734711122259500/231004200000000000   shape 0   z=11311232323233434
+Intermediate Q lower bound (both branches) 388702313335494048234042497711999081651798042906147460359719903018919625168593141637301508094784388425788959622853847364401398405423970050838804130891439842998041092212232827950531049939145533056132240274786450678271468298212369300081941612036396559133765516269773271949911526988278950277352701163642752905
+Intermediate Q lower bound (v7=2) 1747948042007367208716031894503609365027343363433114648687553264394481801144790387167577104851771219245708526216694625644461810660054036721096547662112812628825654231278266598137629755046951098500416243772151038808847429102747756419714352596854775492542189501913052173907859347786462418127264036629852139892274432074238046682999036600893975948987080341349123476736102022994448852420177103852899009920827955795046917314016121253487902617337516731992508771744179464776568692260949720817721238477915647029549491140752554601446748709201950062718019536253328192877733778351129529095677385
+Modulus 21
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+First pass 2456 orbits; 498 require Z_11; 129591 remaining placements; 66658 paired orbits; largest closed ratio 0.999999845726
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+Second pass 66658 orbits; 253 require Z_13; 11630 remaining placements; 9226 triple orbits; largest closed ratio 0.999999339455
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+PASS no21 9226 triple orbits 0.993727907197 3058484066530528734/3077788240000000000 shape 3 1123223113113113 1211121242252353 6332422211211211
+Second power of 11
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+First pass 4912 orbits; 1007 require Z_11; 583170 remaining placements; 355140 paired orbits; largest closed ratio 0.999999950280
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+Nonnegative decomposition 5892 to 300 convex prices
+Verified 20000 of 355140 rows
+Verified 40000 of 355140 rows
+Verified 60000 of 355140 rows
+Verified 80000 of 355140 rows
+Verified 100000 of 355140 rows
+Verified 120000 of 355140 rows
+Verified 140000 of 355140 rows
+Verified 160000 of 355140 rows
+Verified 180000 of 355140 rows
+Verified 200000 of 355140 rows
+Verified 220000 of 355140 rows
+Verified 240000 of 355140 rows
+Verified 260000 of 355140 rows
+Verified 280000 of 355140 rows
+Verified 300000 of 355140 rows
+Verified 320000 of 355140 rows
+Verified 340000 of 355140 rows
+Verified 355140 of 355140 rows
+Rank 2 rows 355140 further splits 739 remaining placements 42907 orbits 31441
+Largest closed ratio 0.999999913695 49329155742634110/49329160000000000 shape and loads 4 2233434113113113 1111211422422633 5343223112112112
+Nonnegative decomposition 3481 to 296 convex prices
+Verified 20000 of 31441 rows
+Verified 31441 of 31441 rows
+Rank 3 rows 31441 further splits 0 remaining placements 0 orbits 0
+Largest closed ratio 0.999857738242 671383658190364147/671479184000000000 shape and loads 3 2234334113113113 1131112233233344 2111211422533522
+PASS: 121 divides the period under the two exponent caps.
+Final lower bound on Q 16843120266251667045549621511645723998701705834794762542247862283878670813592092851809898320986557610582168478313171556714729196706315534920706627004284013045419151858053491119040539293541576541488477480765597397491913031032543811236949096298324808043476607056797775992905043721459049349930119729139878603975844651674268856086021902217472569011036432666505326958301708019877496572330814094584853484874947040896762254422456554134505
+Final lower bound on Q if v7=2 1544521150505348646907895238713821390191268406427294192088286019556581056516172673397665969939826422466430841470205571184030662125155217999063917567800886492139241595613496201623808255219911810699746001553275320170059523483200942844932956324684944733244901828118720816539078266481558634919730973275299918552219978666549950593013572922331403613729076766184086764247411072440902467671501589047980106172670708170530471903688536103707022955792898618469230895657266808971693536558460159985388032154726970476532638597824116948303056016108257595719441476336832468469521673737188566299939885848220622876292450097226847066736392412650784865202731533643489067757237232426710659484691072484552573763088056978023781237777884573930980402682256950510043215614452042609556736850466446841679363322630084705010122748085950406989789968082042838415034900740061497172580930935383065321970641368584097539204282412732088366232948245426609906261921174345745434547969472517166744774028814514949435663738363702376956231467163574903445
+PASS all primary integer tests
+
+$ python3 -B -u limits.py --direct
+Odd primes 9591 largest 99991 slope nodes 575
+Joint atoms 39 mass 1000000000 forms at 11 389
+k23 1 endpoints checked 2805 blocks 2805
+k23 2 endpoints checked 5610 blocks 5610
+k23 3 endpoints checked 8415 blocks 8415
+k23 4 endpoints checked 11220 blocks 11220
+k23 5 endpoints checked 14025 blocks 14025
+k23 6 endpoints checked 16830 blocks 16830
+k23 7 endpoints checked 19635 blocks 19635
+k23 8 endpoints checked 22440 blocks 22440
+k23 9 endpoints checked 25245 blocks 25245
+k23 10 endpoints checked 28050 blocks 28050
+k23 11 endpoints checked 30855 blocks 30855
+k23 12 endpoints checked 33660 blocks 33660
+k23 13 endpoints checked 36465 blocks 36465
+k23 14 endpoints checked 39270 blocks 39270
+k23 15 endpoints checked 42075 blocks 42075
+k23 16 endpoints checked 44880 blocks 44880
+k23 17 endpoints checked 47685 blocks 47685
+k23 18 endpoints checked 50490 blocks 50490
+k23 19 endpoints checked 53295 blocks 53295
+k23 20 endpoints checked 56100 blocks 56100
+k23 21 endpoints checked 58905 blocks 58905
+PASS two exposure tests with the same distribution at ratio 10008 / 10000
+
+$ python3 -B -u audit_limits.py
+Odd primes 9591 largest 99991 slope nodes 575
+Exact rational check (4, 4, 4, 8) PASS
+Exact rational check (3, 4, 6, 6) PASS
+Exact rational check (4, 4, 6, 6) PASS
+
+$ python3 -B -u audit_intervals.py
+105 from 11 through 577 nodes 33048 pure increments 208
+128 from 11 through 727 nodes 48000 pure increments 208
+170 from 11 through 1019 nodes 96192 pure increments 204
+220 from 11 through 1381 nodes 166656 pure increments 204
+350 from 11 through 2371 nodes 532992 pure increments 204
+170 from 13 through 1019 nodes 95616 pure increments 188
+350 from 13 through 2371 nodes 531456 pure increments 188
+PASS local rational checks 1503960 1404
+
+$ CXX=clang++ NO_OMP=1 python3 -B -u audit_forward.py --all --jobs 3
+Compiler /usr/bin/clang++ OpenMP False
+PASS separate hinges 98 transfers
+checked 10 leaves 616 transfers
+checked 20 leaves 1234 transfers
+checked 30 leaves 2394 transfers
+checked 40 leaves 3187 transfers
+checked 50 leaves 3968 transfers
+checked 60 leaves 5180 transfers
+checked 70 leaves 6032 transfers
+checked 80 leaves 6709 transfers
+checked 90 leaves 7393 transfers
+checked 100 leaves 8565 transfers
+checked 110 leaves 9410 transfers
+checked 120 leaves 10312 transfers
+checked 130 leaves 11294 transfers
+checked 140 leaves 12019 transfers
+checked 150 leaves 12984 transfers
+checked 160 leaves 13586 transfers
+checked 170 leaves 14537 transfers
+checked 180 leaves 15559 transfers
+PASS 188 common-law leaves 16333 transfers
+
+$ python3 -B audit.py --long
+CRT and direct permutation check passed 323380 effective load vectors 55304 representatives
+Step kernels agree with geometric sums
+Two orders, exhaustive hinge check through four columns passed
+Exact common denominator check passed 290209 bits
+Finite support 105 last prime 577
+n105 Python integer support check 230898676702341194 231000000000000000
+no7 Python integer support check 229786915054147758 231000000000000000
+no9 Python integer support check 230132792646702864 231008400000000000
+no15 Python integer support check 230539816262972602 230991600000000000
+cap7 Python integer support check 224469312022858464 230991600000000000
+gap31 Python integer support check 229734711122259500 231004200000000000
+PASS
+
+$ python3 -B audit21.py
+no21 fixed 11-placement 230999964362600884 231000000000000000 strict slack 35637399116
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+no21 2 439762949516514593 439763240000000000 slack 290483485407
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+no21 3 3058484066530528734 3077788240000000000 slack 19304173469471266
+PASS
+
+$ python3 -B audit11.py
+The normalized diagonal covers the rational upper estimates at all 72 nodes
+Height-one hinge kernels passed
+square11 fixed 11-placement 230987388515092828 230987400000000000 strict slack 11484907172
+Direct comparison (7, 11) 49329155742634110 49329160000000000 slack 4257365890
+Direct comparison (7, 11, 13) 671383658190364147 671479184000000000 slack 95525809635853
+PASS
+
+$ python3 -B audit_deep.py
+Checking n170
+n170 fixed 11-placement 230991598518356548 230991600000000000 strict slack 1481643452
+Direct comparison (7, 11) 456017116087513088 456017120000000000 slack 3912486912
+Direct comparison (7, 11, 13) 6032238056773316148 6032722624000000000 slack 484567226683852
+Checking c350
+c350 fixed 11-placement 269499998483225732 269500000000000000 strict slack 1516774268
+Direct comparison (7, 11) 548817217945271268 548817260000000000 slack 42054728732
+Direct comparison (7, 11, 13) 7266974947602316596 7267157104000000000 slack 182156397683404
+PASS
+
+$ python3 -B audit_pairs.py --long --exact --gmp
+Exact rational comparison for 11 through 727 bits 440395
+Exact rational comparison for 13 through 727 bits 439052
+n128 fixed 11-placement 230999831031043013 231000000000000000 strict slack 168968956987
+n128 product region 390497157859771790 390723920000000000 strict slack 226762140228210
+Exact rational comparison for 11 through 1381 bits 1664215
+Exact rational comparison for 13 through 1381 bits 1661544
+c220 fixed 11-placement 269494818562833337 269495100000000000 strict slack 281437166663
+c220 product region 281790206575676240 281896760000000000 strict slack 106553424323760
+gap37 fixed 11-placement 231004196592424619 231004200000000000 strict slack 3407575381
+gap37 product region 390965987914077068 391992080000000000 strict slack 1026092085922932
+PASS
+
+Optional examples for discovering fresh weights
+
+$ python3 -B -u search_example.py
+Finite support 105 last prime 577
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+Relaxation 92 price groups 1252 cuts 0.997839742
+Ungrouped integers 230945081534791994 231004200000000000
+One valid row, without reading the saved weights
+3 2234334113113113 2839 2839 5269 5269 2990 2990 1045 0 0 3508 0 0 3508 0 0 3508 1022 1022 0 0 1124 1124 0 2824 2824 0 2824 2824 0 2824 2824 0
+
+$ python3 -B -u find_weights.py n170
+Nonnegative decomposition 3116 to 300 convex prices
+pass 0 candidate 1.07200405
+pass 10 candidate 1.02089384
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+PASS fresh integer certificate 6025877213446684189 6032728080000000000 gap 6850866553315811
+3 2234334113113113 1211121242252353 6332422211211211 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1150 0 0 0 520 0 0 310 0 0 684 0 0 79 0 0 0 0 0 0 0 0 1024 0 9 1235 0 0 1235 0 0 0 0 0 0 618 0 0 0 1024 0 0 675 0 0 458 1605 296 0 0 364 0 0 372 0 0 149 0 0 630 0 0 0 0 861 1868 1440 0 0 142 0 0 152 0 0 0 0 0 0 1052 0 0 0 0 0 525 0 0 777 0 0 610 0 0 0 253 0 0 0 927 0 0 247 0 0 0 0 0 0 706
+
+$ python3 -B -u find_weights.py c350
+Nonnegative decomposition 3236 to 300 convex prices
+pass 0 candidate 1.08124683
+pass 10 candidate 1.0050712
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+PASS fresh integer certificate 7108039547617454275 7128102408000000000 gap 20062860382545725
+3 2234334113113113 1211121363242242 3632242121121121 949 0 0 0 762 0 0 0 0 0 130 0 0 0 0 0 0 0 0 0 0 1193 0 206 0 0 128 0 0 151 0 0 0 0 0 0 0 0 0 0 369 0 728 117 0 589 0 377 0 0 0 0 0 0 0 0 0 1426 0 0 1236 7 0 845 0 132 0 0 0 0 0 194 0 0 0 0 0 0 0 0 613 864 1939 853 654 682 535 0 0 0 0 0 0 0 0 0 0 757 0 0 0 0 0 790 766 0 0 1299 0 262 1447 0 0 0 0 1002 0 0 0 0 0 0 0 0 0 0 0 0
+
+$ OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 python3 -B -u find_law.py
+Candidates after averaging 318 site orbits 4
+Compiler /opt/homebrew/bin/g++-16 OpenMP True
+Iteration 0 search score 1.0223363
+Iteration 1 search score 1.1801524
+Iteration 2 search score 1.1801524
+Iteration 3 search score 1.1820679
+Iteration 4 search score 1.1820696
+Iteration 5 search score 1.1820696
+Iteration 6 search score 1.1820696
+Iteration 7 search score 1.1820696
+New integer law 255 1121112224224336 16 2226333111111111 130 2244335112112112 4 2253335112112112 95 3362224112112112
+Hinge floors 47/36 8/13 20/71 1/8 1/16
+Hinge obstruction 547 98
+Orbit 0 hinge expectations 458/375 421/750 141/500 97/750 19/300
+Orbit 1 hinge expectations 573/500 82/125 89/250 8/125 4/125
+Orbit 2 hinge expectations 949/750 227/375 121/500 67/750 0
+Orbit 3 hinge expectations 461/375 17/30 17/60 17/150 17/300
+Prefix length 0 tests 4 divided 4 children 20
+Prefix length 1 tests 20 divided 7 children 63
+Prefix length 2 tests 63 divided 7 children 77
+Prefix length 3 tests 77 divided 3 children 45
+Prefix length 4 tests 45 divided 0 children 0
+Closed leaves 188 last (1019, 2, (2, 3, 3))
+PASS common law, all 168 parameters, normalized lower ratio 1001/1000
+
+All listed commands completed successfully.

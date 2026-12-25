@@ -1,0 +1,106 @@
+sha256 fbdc2043dd7ddb697f75ff226faf44de4152e4e616f8d005899aea187e523d45
+axioms Classical.choice, Quot.sound, propext
+theorems Odd45.omega_ge_40, Odd45.omega_ge_52, Odd45.omega_ge_62, Odd45.Joint.many_large_primes, Odd45.price_bound, Odd45.compare, Odd45.Stage.stage_dcx, Odd45.rebate, Odd45.transfer_bound, Odd45.three_mem, Odd45.Unlimited.period_needs_three, Odd45.fortyfive_dvd, Odd45.capped_profile, Odd45.primes_through_19, Odd45.Forward.clipped_increment, Odd45.Forward.adjoint_step, Odd45.Forward.forward_stage
+checking with leanchecker
+Lean default kernel accepts the solution
+PASS leanchecker
+checking with lean4lean
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece56._proof_1_1: lean4lean took 1424
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece65._proof_1_1: lean4lean took 1377
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece36._proof_1_1: lean4lean took 1379
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece11._proof_1_1: lean4lean took 1369
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece74._proof_1_1: lean4lean took 1382
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece72._proof_1_1: lean4lean took 1405
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece7._proof_1_1: lean4lean took 1412
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece47._proof_1_1: lean4lean took 1397
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece69._proof_1_1: lean4lean took 1367
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece55._proof_1_1: lean4lean took 1410
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece16._proof_1_1: lean4lean took 1439
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece12._proof_1_1: lean4lean took 1441
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece51._proof_1_1: lean4lean took 1393
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece18._proof_1_1: lean4lean took 1386
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece38._proof_1_1: lean4lean took 1376
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece17._proof_1_1: lean4lean took 1413
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece24._proof_1_1: lean4lean took 1426
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece76._proof_1_1: lean4lean took 1446
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece60._proof_1_1: lean4lean took 1464
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece44._proof_1_1: lean4lean took 1479
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece32._proof_1_1: lean4lean took 1346
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece1._proof_1_1: lean4lean took 1466
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece54._proof_1_1: lean4lean took 1421
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece10._proof_1_1: lean4lean took 1450
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece22._proof_1_1: lean4lean took 1406
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece15._proof_1_1: lean4lean took 1447
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece53._proof_1_1: lean4lean took 1355
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece63._proof_1_1: lean4lean took 1366
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece50._proof_1_1: lean4lean took 1353
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece4._proof_1_1: lean4lean took 1379
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece73._proof_1_1: lean4lean took 1493
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece6._proof_1_1: lean4lean took 1398
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece0._proof_1_1: lean4lean took 1408
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece25._proof_1_1: lean4lean took 1376
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece68._proof_1_1: lean4lean took 1379
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece9._proof_1_1: lean4lean took 1400
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece35._proof_1_1: lean4lean took 1453
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece5._proof_1_1: lean4lean took 1448
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece13._proof_1_1: lean4lean took 1442
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece28._proof_1_1: lean4lean took 1388
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece19._proof_1_1: lean4lean took 1426
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece27._proof_1_1: lean4lean took 1409
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece21._proof_1_1: lean4lean took 1400
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece30._proof_1_1: lean4lean took 1349
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece59._proof_1_1: lean4lean took 1414
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece8._proof_1_1: lean4lean took 1415
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece71._proof_1_1: lean4lean took 1355
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece57._proof_1_1: lean4lean took 1395
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece39._proof_1_1: lean4lean took 1420
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece37._proof_1_1: lean4lean took 1421
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece26._proof_1_1: lean4lean took 1394
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece23._proof_1_1: lean4lean took 1392
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece29._proof_1_1: lean4lean took 1430
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece46._proof_1_1: lean4lean took 1476
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece64._proof_1_1: lean4lean took 1445
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece58._proof_1_1: lean4lean took 1593
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece40._proof_1_1: lean4lean took 1377
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece75._proof_1_1: lean4lean took 1317
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece43._proof_1_1: lean4lean took 1750
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.warm._proof_1_1: lean4lean took 1557
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece34._proof_1_1: lean4lean took 1889
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece20._proof_1_1: lean4lean took 2081
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece70._proof_1_1: lean4lean took 1966
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece45._proof_1_1: lean4lean took 1880
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece52._proof_1_1: lean4lean took 1825
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece33._proof_1_1: lean4lean took 1826
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece42._proof_1_1: lean4lean took 1391
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece62._proof_1_1: lean4lean took 1611
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece49._proof_1_1: lean4lean took 2061
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece41._proof_1_1: lean4lean took 1896
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece67._proof_1_1: lean4lean took 1866
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece2._proof_1_1: lean4lean took 1822
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece31._proof_1_1: lean4lean took 1810
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece61._proof_1_1: lean4lean took 2020
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece48._proof_1_1: lean4lean took 1976
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece14._proof_1_1: lean4lean took 1919
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece66._proof_1_1: lean4lean took 1932
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece3._proof_1_1: lean4lean took 1728
+[anonymous]:thmDecl _private.Odd45.Simple.Pictures.0.Odd45.Small.picture_bounds._proof_1_1: lean4lean took 22198
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk3._proof_1_1: lean4lean took 2341
+[anonymous]:thmDecl _private.Odd45.Wide.Inner.0.Odd45.Wide.piece77._proof_1_1: lean4lean took 1658
+[anonymous]:thmDecl _private.Odd45.Joint.Final.0.Odd45.Joint.primes51._proof_1_1: lean4lean took 3399
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk6._proof_1_1: lean4lean took 2434
+[anonymous]:thmDecl _private.Odd45.Joint.Cert51.0.Odd45.Joint.passes51._proof_1_1: lean4lean took 7689
+[anonymous]:thmDecl _private.Odd45.Simple.Table.0.Odd45.Small.checked39._proof_1_1: lean4lean took 14777
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk4._proof_1_1: lean4lean took 2569
+[anonymous]:thmDecl _private.Odd45.Arithmetic.Support.0.Odd45.Small.outside._proof_1_1: lean4lean took 1173
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk7._proof_1_1: lean4lean took 2523
+[anonymous]:thmDecl _private.Odd45.Joint.Cert61.0.Odd45.Joint.passes61._proof_1_1: lean4lean took 11690
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk8._proof_1_1: lean4lean took 2596
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk5._proof_1_1: lean4lean took 2537
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk10._proof_1_1: lean4lean took 1036
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk9._proof_1_1: lean4lean took 2658
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk1._proof_1_1: lean4lean took 2574
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk0._proof_1_1: lean4lean took 2548
+[anonymous]:thmDecl _private.Odd45.Unlimited.GridProof.0.Odd45.Unlimited.chunk2._proof_1_1: lean4lean took 2523
+[anonymous]:thmDecl _private.Odd45.Joint.Final.0.Odd45.Joint.primes61._proof_1_1: lean4lean took 5555
+checked 16643 declarations
+PASS lean4lean

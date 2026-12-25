@@ -1,0 +1,19 @@
+The compressed JSON Lines file is a generated proof export of the named
+Odd45 theorems and their transitive dependencies. Its declarations include
+library material from Lean and mathlib, translated by the Lean exporter.
+No toolchain binaries are included.
+
+Lean 4.37.1, commit 6be762c4573d467cf3159beda61a8e74cc269a36
+https://github.com/leanprover/lean4
+License text in Lean-LICENSE.
+
+Mathlib, commit 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf
+https://github.com/leanprover-community/mathlib4
+Copyright the mathlib contributors. Apache License 2.0 in Mathlib-LICENSE.
+Transitive source dependencies and exact revisions are listed in
+../lake-manifest.json. Batteries, Qq, aesop, plausible, importGraph,
+LeanSearchClient and proofwidgets use the same Apache License 2.0.
+The upstream Cli license is included separately.
+
+The Odd45 project adds its own declarations. No authorship or endorsement
+of the Odd45 results by the upstream contributors is implied.

@@ -1,0 +1,145 @@
+{
+  "archives": {
+    "Erdos7-Lean.zip": {
+      "length": 22400779,
+      "sha256": "24087a9aa16d8d68126cee5256beaf51c6fa6ec3a8afd5565ec4fcee277650bb",
+      "files": 100,
+      "parts": [
+        [
+          3300000,
+          "b72d1a03c0706a1af94454a1616317202d1841b52d8a7da1e45bda961b1283a9"
+        ],
+        [
+          3300000,
+          "fe7e02422ce32158d38664b388adbba439d5ca419842414acae658270634400b"
+        ],
+        [
+          3300000,
+          "6ff410656475af586e4f788670135d4139d6b1ca665a77444c5985426a47f514"
+        ],
+        [
+          3300000,
+          "8e93386331a4e6336c7ea61b14ebb87099025bebedb5f970f937637268e9e11c"
+        ],
+        [
+          3300000,
+          "b5a3358183ec4fd1aa910f18955387bd8b596031b22b1bcfc1b1864780e5a58c"
+        ],
+        [
+          3300000,
+          "03538bc35b8c0b2d5aaf27b6db4c44ff9a6d559099b721007f63fdb815dbb394"
+        ],
+        [
+          2600779,
+          "4718ee4630cfb2983ba03bcf2057cde6d8714e1867ffa5c395d309c1c0b714f2"
+        ]
+      ]
+    },
+    "Erdos7-odd45.zip": {
+      "length": 74360914,
+      "sha256": "9dc2f1ee2e81403b43414e67e689d5306d90ab230346ccf60956634ece104487",
+      "files": 186,
+      "parts": [
+        [
+          3300000,
+          "540356c2a2164be83c5c8c88e0f4e041abab50deca63a08efa5efed95a0e84bd"
+        ],
+        [
+          3300000,
+          "e8768e266735d88db85acd4b5adb2f38d7ada5f951d680d5f2e3fd69a9d29f6d"
+        ],
+        [
+          3300000,
+          "b89045c567a20495e6e9b5ae0eb51c94e19d7933d3d6aa300db32cf034158804"
+        ],
+        [
+          3300000,
+          "1a32cc58015c367ec333df6609369918d401f5a47b492b21215521570dd1b781"
+        ],
+        [
+          3300000,
+          "afab47d3cfc3c7e5c2454611a9dfe51decd77f9f53b64d70f1918d6d0c96d63c"
+        ],
+        [
+          3300000,
+          "1831c42a3a0a84ad74586c507545f5d70d43ffc0aaf42cd0e438c8fcd584867a"
+        ],
+        [
+          3300000,
+          "ab11c33f5d05f3f0041eb6073edd81324e0bda1d531ce2e136c4af955d31fe2c"
+        ],
+        [
+          3300000,
+          "0af8c75d0b756876b2d5a3c4399be46442008c27bf553392e1800ac31861aa2b"
+        ],
+        [
+          3300000,
+          "5645df1beb6ddc609ba36a217feb443930479da6312b64b911afcf2b8b3608d3"
+        ],
+        [
+          3300000,
+          "fd250219adfa256234c86c9d0c3956a52516ce859cfd7b4e8c8d5f1da99255a3"
+        ],
+        [
+          3300000,
+          "106f330dd03ba85ce0f5820d333c6c3a7b4f414e4c3e60581fcf6c17e2d68756"
+        ],
+        [
+          3300000,
+          "756c9b79f621d1c8ea4bfbd90f50f6a7c1f97c67c1ea2ca5039db57f6696dbf4"
+        ],
+        [
+          3300000,
+          "d2a3fe6b7986f0e55d5caae374b7041db6257bf5486f0ec6583623aec20bb79f"
+        ],
+        [
+          3300000,
+          "edaa9c563f2ed3d6723974702c41bed4c01998c0555fcba041de0addfce333d9"
+        ],
+        [
+          3300000,
+          "f7b782aab94cffa8637b13e095b16f4d04728fae9369681824a1b78a5aa90c9e"
+        ],
+        [
+          3300000,
+          "59997075bc3b371d01812633cfee5cb8b933643581985230dcf394a0f5e8a4c5"
+        ],
+        [
+          3300000,
+          "9eb573b764d927d3c39c2f69548294d988e895ea81d5392cbc7f5b89cadfddfd"
+        ],
+        [
+          3300000,
+          "d96ee198cda3c091323da4d1c8e15e700dce69bd6a07742c7c9725c2a1a4c130"
+        ],
+        [
+          3300000,
+          "4172cb5d0a7abe3a687778626140633c0d9d7a891ebe1394e6ae9290f4a5cbad"
+        ],
+        [
+          3300000,
+          "592e466a7db2f44cd3da200720adf026847ad45ceb9d5cdc66dc7f41345a7c02"
+        ],
+        [
+          3300000,
+          "d144772e5507778a3d861f316c0ac8f575da520c59152f034fdd59f802df23ec"
+        ],
+        [
+          3300000,
+          "c3edc08204fff99c2d8c5da873cea1d5364cc228c629b6e89abe53586d71abd3"
+        ],
+        [
+          1760914,
+          "371e1efc63c20c8f8854218ed76c5427c591a5a4fde81f94b4877493b9f35b60"
+        ]
+      ]
+    }
+  },
+  "restore": {
+    "odd45/cert/c350pairs.txt.xz": "355a1ae3fb48be8c57aad773b2b4cb0cbbc7036a57a144b579bc7751a9bb4497",
+    "odd45/cert/square11pairs.txt.xz": "2cd68d2cfb6d5468b0478a0aae3204290326b02ccdb2d6b23168d92d4acf255f",
+    "odd45/cert/n170pairs.txt.xz": "a53293a7bd0425ff622f781bfa6114f1861087989428e456c3d5999716104d87",
+    "odd45/lean/verified/Odd45.jsonl.xz": "7c013ccc57fb876e3b1694bffc68cc842ffb171a9f9a0a155aa8c1e0e63a4b35",
+    "odd45/lean/Odd45/Wide/Inner.lean": "5c4ec972562bc92f5e153af07edfce9dbc5be1716eba43fcfeb09ed3995b3aee"
+  }
+}
